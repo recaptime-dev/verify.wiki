@@ -4,10 +4,10 @@ As the repository's README says, this is currently **work-in-progress**.
 ## Table of contents
 
 * [The verification process](Verification-Process)
-    * [For content creators](Verification-Process/Content-Creators)
-    * [For publishers](Verification-Process/Publishers)
-* [Server development](dev)
-    * [Local dev](Development/localhost)
-    * [Gitpod](Development/Gitpod)
+    * [For content creators](Verification-Process#Content-Creators)
+    * [For publishers](Verification-Process#Publishers)
+* [Server development](Development)
+    * [Local dev](Development#localhost)
+    * [Gitpod](Development#gitpod)
 * [Deployment](Deployment)
-    * [Vercel (Zeit NOW)](Deployment/Vercel)
+    * [Vercel (Zeit NOW)](Deployment#vercel)
