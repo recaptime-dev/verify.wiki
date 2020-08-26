@@ -3,12 +3,11 @@ As the repository's README says, this is currently **work-in-progress**.
 
 ## Table of contents
 
-* [The verification process](verification-process)
-    * [For content creators](verification-process/content-creators)
-    * [For publishers](verification-process/publishers)
+* [The verification process](Verification-Process)
+    * [For content creators](Verification-Process/Content-Creators)
+    * [For publishers](Verification-Process/Publishers)
 * [Server development](dev)
-    * [Local dev](dev/localhost)
-    * [Gitpod](dev/gitpod)
-* [Deployment](deploy)
-    * [Heroku](deploy/heroku)
-    * [Vercel (Zeit NOW)](deploy/vercel)
+    * [Local dev](Development/localhost)
+    * [Gitpod](Development/Gitpod)
+* [Deployment](Deployment)
+    * [Vercel (Zeit NOW)](Deployment/Vercel)
