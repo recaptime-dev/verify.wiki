@@ -11,7 +11,11 @@ As the repository's README says, this is currently **work-in-progress**.
     * [Local dev](Development#localhost)
     * [Gitpod](Development#gitpod)
 * [Deployment](Deployment)
-    * [Vercel (Zeit NOW)](Deployment#vercel)
+* Appedixes for Cobntributors and Maintainers
+    * [YAML Reference](YAML-Reference)
+    * [Communitiy Listing Directory](Communities)
+    * [Category Listing Directory](Categories)
+    * [Glossary](Glosary)
 
 ## Contributing
 
@@ -28,5 +32,11 @@ you, unless you told Git to do so otherwise, [see Andrei Jiroh's config](https:/
 on how he did it.
 
 1. Clone the repo, as usual.
-2. Navigate into it, then do `git submodule init` and do `cd docs`.
+2. Navigate into it, then do `git submodule update --init` and do `cd docs`.
 3. Profit! Happy editing!
+4. Ready to push? Push your commits to be published into the GitHub repo's wiki.
+    * Can't push because you need contributor access and want to contribute? Let us know in the issue tracker! You may need to [complete the sign-off process][signoff] and optionally [sign our CLA, based on harmony CLA][cla] for first time contributors. (You can skip the legalese stuff as agreeing to our [Community Code of Conduct][codeofconduct])
+
+[cla]: https://rtapp.tk/oss-cla
+[signoff]: https://signoff.rtapp.tk
+[codeofconduct]: https://github.com/MadeByThePinsHub/policies/blob/master/CODE_OF_CONDUCT.md
